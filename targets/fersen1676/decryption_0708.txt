@@ -1,0 +1,106 @@
+# Unedited output of key.tsv on transcription_0708.txt. Nulls ·, code words [value], codes without value <n>, clear text ⟨...⟩. Nothing corrected.
+113R L01	⟨Ewrer Königl. Maytt. gnädigste zwo Schreiben vom 4t und 7t⟩
+113R L02	⟨Julij sind mier nebest dem Clave von dem zurück gekomme-⟩
+113R L03	⟨nen expreßen heute abend glocke 9. wol überliefert, eben⟩
+113R L04	⟨als eingeschloßenes zum andermahl wieder zurücke kahme,⟩
+113R L05	⟨weilen die abgeschickte expressen⟩we·gen·[der]
+113R L06	schnap·hanen·[nicht][durch]kom·me
+113R L07	n·koen·nen·⟨wieder, welche woll nötig were eine⟩
+113R L08	exe·cuti·ons·p·ar·they
+113R L09	·gehen·[zu]las·sen·damitt
+113R L10	[die]furcht·wiederdar·ein
+113R L11	geb·racht⟨werden möchte, weilen alles itzund im⟩
+113R L12	lan·de[Feind]i·st·[undt]demfein·
+113R L13	de·anhaengig⟨wozu die bey dem⟩auf·
+113R L14	bruchuorge·gangenedis
+113R L15	ordre·[nicht]wen·ig⟨contribuirt hat. Hel-⟩
+113R L16	⟨singborg ist über, wie Ew. K. Mt. aus dem beykommenden ersehen, nun⟩
+113R L17	⟨stehet der feind vor LandsCrona, ich kan aber⟩keine·
+113R L18	kund·schafthinoderher
+113R L19	hab·en·wieesda·[zu]stehet
+113R L20	⟨ohne daß man zuweilen⟩[des]nachtesdaschi
+113R L21	s·senhoe·ret⟨Zwischen hier⟩[undt][Landskrona]ha
+113R L22	bensieein·igekriegsb
+113R L23	[Schiff]geleget·[die]dakreutzen
+114L L01	[undt]al·souerhindern·[daß]·
+114L L02	keinboth·hinkom·men·
+114L L03	kan·[zu][Land]ewillsichauch·
+114L L04	keinerhinwagenob[ich]sie
+114L L05	gleich[mit][Geld][zu]erkauffem·
+114L L06	bemuehetbin[da]al·leba·
+114L L07	rendem[Feind]anhangen⟨und von⟩h
+114L L08	ertzentrewseyn⟨auch alles was⟩
+114L L09	⟨nur⟩[von]schwedi·scherna
+114L L10	tionist·man[undt]weibia
+114L L11	ihreprie·sterselbst
+114L L12	[die]schwedischsindbe·
+114L L13	raubenuebeltracti·
+114L L14	ren[undt]dem[Feind]euerrhaten
+114L L15	⟨Wo nicht einige⟩[Partei]en[von][der][Armee]⟨wieder gehen und sich⟩
+114L L16	sehenlassen·[daß]eine·
+114L L17	furcht⟨wieder⟩untersiekom
+114L L18	me·sowirdes[mit]denschn
+114L L19	aphanengarubeqhand·
+114L L20	nehmen·⟨Denn sie sagen⟩offent·
+114L L21	lichewerkoenigli··
+114L L22	chemdiestethabendie·
+114L L23	ses[Land]schon[quitt-]t⟨Gestern morgen⟩
+114L L24	⟨kahm eine Feindliche parthey von 500. Pferden gantz unvermuthlich⟩
+114L L25	⟨vor die Stat, und weilen die Reuter wache nicht wol zugesehen,⟩
+114L L26	⟨waren Sie biß auff dem Dam vorm Oster thor, da sie einige⟩
+114L L27	⟨Leute todt schoßen und weg führeten ohngefehr 10. oder 12. Man,⟩
+114L L28	⟨und trieben eine gute Parthey Vieh und Pferde hinweg. Ich⟩
+114L L29	⟨habe den H. Obersten Lübecker beordret⟩[Krieg]srecht·
+114L L30	ueber[die][Reuter][Wacht][zu]haltendie
+114L L31	[nicht]einmahllarmengemache
+114L L32	t·iaihregedop·pelte·
+114R L01	schildwache[auf]demhuegel·
+114R L02	uormthorhatwegneh·men·
+114R L03	⟨laßen. Ich weiß nicht, wie es ist,⟩[die]leutesind
+114R L04	sogaraus[der]gewohnheitge
+114R L05	kommen[daß]sie[auch]recht[von]for·
+114R L06	nenanfangenmussenzuler·
+114R L07	nen··⟨Eß war bey dem⟩laermensoei
+114R L08	ne·consternation·beial
+114R L09	len[daß][ich]es[nicht]glaubenkoente
+114R L10	wenn[ich]es⟨nicht gesehen hette. Die⟩meisten
+114R L11	[Offizier][undt][Soldat]ensindniemahls·da·
+114R L12	beigewesen[undt]habekderglei
+114R L13	chenactus[nicht]gesehen·⟨Darümb⟩
+114R L14	⟨muß man⟩fuersichtmitihnen··
+114R L15	umbgehenb[undt]ihnenstets[von]·
+114R L16	solchendingen·uorpredi·
+114R L17	gen[daß]mansiedazugewene··
+114R L18	⟨Mit⟩[Proviant]will[ich]nach[der]mesna·
+114R L19	ge[die]⟨ich eingerichtet habe⟩wolsex[Monat]aus
+114R L20	kommen⟨Gott gebe,⟩[ich]hettenoch
+114R L21	etwa·fuenfhundertgute
+114R L22	knechte[undt]einhundert··
+114R L23	teutschereuter·[die][des]·
+114R L24	partheyreitensgewoh
+114R L25	netsind·[undt]nocheinean·
+114R L26	zahlstuecke[undt]einepar·
+114R L27	they[Ammunition][den][ich]binsehr···
+114R L28	schlechtdamitin[der][Stadt]·
+114R L29	uer·sehen[undt]auf[die]bergs
+114R L30	leutehabe[ich]mich[nicht]gros
+114R L31	zuuerlassen·dasmeiste
+115L L01	istschlechtuolck····
+115L L02	ieden·nuchwil[ich]thun··
+115L L03	wieeinredlicher[undt]getre
+115L L04	wer··diener···⟨Ew. K. Mt.⟩und
+115L L05	wedermudhenochblut·
+115L L06	nochlebenscho··nen·
+115L L07	⟨Die gestrige nacht und heute hat man starck zu Ustet schießen⟩
+115L L08	⟨gehöret, ja gantze Salven mit Stücken, man kan nicht wissen⟩
+115L L09	⟨was es bedeutet; ich habe aber⟩einenbau
+115L L10	renaus[der][Stadt]hinauszu·
+115L L11	uernemenwasessein
+115L L12	mag··⟨Gott gebe Ew. K. Mt.⟩[Flotte]komme·
+115L L13	ihnenunuermutlich··
+115L L14	uberdenhals···wann·
+115L L15	siemitihremuolck[undt]·
+115L L16	stuckeninustedenga
+115L L17	giretsind·⟨Der allerhöchste stehe⟩
+115L L18	⟨E. K. Mt. bey, schütze und erhalte Sie, und führe selbst ihre⟩
+115L L19	⟨Sache aus. Ich will sterben⟩

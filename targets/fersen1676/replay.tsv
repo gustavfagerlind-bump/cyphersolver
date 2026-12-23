@@ -1,5 +1,13 @@
 # key replay (docs/_replay.py): every word where the reading is not the key output
 line	cipher	key_output	reading	class
+0708	59 55 18 19 27 69 94 84 96	erkauffem	erkauffe[n]	marked
+0708	87 19 22 59 15	baren	ba[u]ren	marked
+0708	52 29 26 12 23 19 48 16	ubeqhand	ube[r]hand	marked
+0708	38 16 33 26 32 75 59 17	mdiestet	m[a]iestet	marked
+0708	310 42	quitt-t	quitt[ire]t.	marked
+0708	23 19 54 26 76	habek	habe[n]	marked
+0708	36 85 26 55 32 99 64 23 75	fuersicht	fuersicht[ig]	marked
+0708	46 26 95 59 73 84	gewene	gewe[h]ne.	marked
 0710	79 33 87 22 19 64 75	gibract	g[e]brac[h]t	marked
 0710	74 99 65 84 86 87 59 73	diselben	di[e]selben	marked
 0710	62 83 56	woh	woh[l]	marked

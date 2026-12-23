@@ -1,4 +1,4 @@
-"""Adapter for docs/_replay.py: key.tsv applied to the six transcriptions of July 1676, against the
+"""Adapter for docs/_replay.py: key.tsv applied to the seven transcriptions of July 1676, against the
 readings. Same method as targets/fersen1677/replay.py (Kvant's letter key).
 
 Two-digit groups are letters or nulls, three-digit groups nomenclator words (key.tsv). Clear passages of the letter
@@ -11,7 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DIVIDED = False
 SOURCES = {'key': 'key.tsv', 'transcription': 'transcription_<doc>.txt', 'reading': 'reading_<doc>.txt'}
 POLYPHONY = {}
-DOCS = ('0710', '0711', '0711dup', '0713', '0717', '0719')
+DOCS = ('0708', '0710', '0711', '0711dup', '0713', '0717', '0719')
 
 
 def _key():

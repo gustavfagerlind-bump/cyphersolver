@@ -7,7 +7,7 @@
     ],
     "summary": "The key of fersen1677 (Viktor Kvant, issue #1566): two-digit homophonic letters, nulls (7, 8, 9 and groups ending in 0 or 1) and three-digit code words. Groups 392 and above fit no word and are read as nulls (probable).",
     "symbol_kind": "digits",
-    "distinct_symbols": 184,
+    "distinct_symbols": 192,
     "diacritics": {
       "used": false
     },
@@ -35,7 +35,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "partial",
-      "where": "The letter of 13 July is deciphered between the lines, and the first words of 17 July. No printed edition found; older Scanian War editions were not searched.",
+      "where": "The letters of 8 and 13 July are deciphered between the lines, and the first words of 17 July. No printed edition found; what was searched is in NOTES.md, and two editions of papers from the war could not be opened.",
       "found": "before attempt",
       "used": true
     },
@@ -55,8 +55,41 @@
     "last_date": "2026-12-23"
   },
   "target": "fersen1676",
-  "title": "Fabian von Fersen to Karl XI from Malmö, 10-19 July 1676: five letters in the key of fersen1677 (Riksarkivet R0003389)",
+  "title": "Fabian von Fersen to Karl XI from Malmö, 8-19 July 1676: six letters in the key of fersen1677 (Riksarkivet R0003389)",
   "documents": [
+    {
+      "id": "0708",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, SE/RA/1134/12/1/7 (image series R0003389), image 113R, 114L, 114R, 115L",
+      "date": "Malmö, 8 July 1676",
+      "year": 1676,
+      "country": "Sweden",
+      "route": "Fabian von Fersen (Malmö) -> Karl XI",
+      "places": {
+        "from": "Malmö",
+        "to": "unknown"
+      },
+      "language": "German",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Decipherment of the time between the lines, over all cipher passages.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 1620,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_0708.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "good",
+        "notes": "One reading from enlarged images, compared line by line with the interlinear decipherment. No second independent transcription."
+      }
+    },
     {
       "id": "0710",
       "read": "read in part",
@@ -272,6 +305,15 @@
         "contextual inference"
       ],
       "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "reading",
+      "what": "The letter of 8 July 1676 transcribed with its interlinear decipherment and read with the same key. It adds seven code values, agrees with the other codes that occur in it, and contains none of the codes that rest on context.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -289,7 +331,7 @@
       "contemporary decipherment"
     ],
     "provenance": "contributed",
-    "fraction_read": 0.895,
+    "fraction_read": 0.91,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
     "credits": [
@@ -312,7 +354,7 @@
       {
         "item": "Code values from context only (122, 151, 167, 242, 256, 277, 306, 319, 331, 339, 349, 352, 357, 360) and 119, 135; unread codes 107, 114, 117, 159, 161, 226, 300",
         "blocker": "workable",
-        "detail": "The letter of 8 July 1676 (images 113R-115L) is deciphered in full at the time and is not transcribed yet; it may settle some of them."
+        "detail": "The letter of 8 July 1676, deciphered in full at the time, was transcribed on 2026-12-23; none of these codes occurs in it. Other letters in the same key, or its nomenclator, could settle them."
       },
       {
         "item": "Letters that the writer left out or miswrote",
@@ -325,6 +367,21 @@
       }
     ],
     "texts": [
+      {
+        "doc": "0708",
+        "label": "Malmö, 8 July 1676 (113R, 114L, 114R, 115L)",
+        "transcription": "transcription_0708.txt",
+        "decryption": "decryption_0708.txt",
+        "reading": "reading_0708.txt",
+        "translation": "translation_0708.txt",
+        "language": "de",
+        "state": "read",
+        "clear_markup": "⟨⟩",
+        "read_share": 0.968,
+        "cipher_words": 345,
+        "holes": 11,
+        "summary": "The snapphanar stop the couriers; the peasants side with the enemy and say that the king has given up Scania; an enemy party of 500 horse reached the East Gate the day before; the garrison is out of practice; provisions for six months, but little ammunition; firing heard from Ystad. Deciphered between the lines at the time."
+      },
       {
         "doc": "0710",
         "label": "Malmö, 10 July 1676 (115R)",
