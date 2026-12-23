@@ -78,8 +78,9 @@ in-utile, in-fini, mo-in-s), 1167 as "M.", 488 as "lus" (au p-lus tot, no. 42), 
 La Vrilliere in no. 41.
 
 Since 23 Dec 2026: 818 is *in* and 1167 is also *m* in the alphabetical key (image 22), so those places are table values
-and no longer guesses; 488 in no. 42 is now a one-digit slip (485 *lu*, below). 878 as *in* (four places in no. 38, one
-in no. 39) and 704 as *peu* stay guesses: 878 for 818 is one digit, but those places have not been looked at on the images.
+and no longer guesses; 488 in no. 42 is now a one-digit slip (485 *lu*, below). 878 as *in* (three places in no. 38, one
+in no. 39) was looked at on the images on 23 Dec 2026 and is now a one-digit slip (section "Second round" below); 704 as
+*peu* stays a guess.
 New guesses, written `{number value}` and not counted as read because the group is a whole word or the correction is more
 than one digit: no. 38 and 39 `{410 La Haye}` (419; both letters open "1047 410 89 1121 1100", La Haye le quinze juillet,
 and no. 40 writes 419 La Haye in the same place), no. 38 `pro{107 po}se` (1007, a 0 left out), no. 39 `{346 vingt}` (348),
@@ -93,8 +94,8 @@ The contributor's checks on the image are his (AI readings); the unchecked ones 
 
 - `368` (key image 24, no. 38 "interce[368]te") - read: p (since 7 Dec; was unread `[368 g?]`); checked: image, decode; a flourished C or G on the table image, the context wants p, and A. Beling's reading of the alphabetical key (image 22) gives p; still AI readers only.
 - `378` (key image 24, "quittant") - read: t (since 23 Dec 2026; key table changed); was unread; checked: image, decode; neither the table value p nor the second reading r fits the context. On 22 Dec 2026 an AI agent read 378 under t in the alphabetical key (image 22: 116, 852, 378), as G. Fagerlind proposed (issue #3096); *quittant* fits.
-- `1167` (key image 24, nos. 38 and 41 "M.") - read: `{1167 M.}` guess; checked: image, decode; the table gives "est,es", the writer seems to use it for M. (1166 is m). Image 22 has 1167 twice, under m (70, 295, 769, 1167) and under "est, es" (AI reading, 22 Dec 2026), so *M.* has support in the key. Since 23 Dec 2026 the key table gives `1167 est,es,m` and *M.* is read as a table value.
-- `488` (key image 18, no. 42 "au p[lus] tot") - read: `{488 lus}` guess; checked: image, decode; the table gives "Louis", the context wants "plus".
+- `1167` (key image 24, nos. 38 and 41 "M.") - read: M. (table value since 23 Dec 2026; was a guess); checked: image, decode; the table gives "est,es", the writer seems to use it for M. (1166 is m). Image 22 has 1167 twice, under m (70, 295, 769, 1167) and under "est, es" (AI reading, 22 Dec 2026), so *M.* has support in the key. Since 23 Dec 2026 the key table gives `1167 est,es,m` and *M.* is read as a table value.
+- `488` (key image 18, no. 42 "au p[lus] tot") - read: one-digit slip for 485 *lu* since 23 Dec 2026 (was `{488 lus}` guess); checked: image, decode; the table gives "Louis", the context wants "plus".
 - `770` (key image 18, no. 42 "autori[770]") - read: unread; checked: image, decode; not legible in the table, 809 is "o".
 
 ## A third, independent transcription compared (issue #1342, Brice Dudout, 7 Dec 2026)
@@ -220,8 +221,40 @@ no. 38 0.982 (was 0.968), no. 39 0.994 (0.975), no. 40 0.992 (0.977), no. 41 0.9
 Counting every guessed word as a hole as well: 0.974, 0.977, 0.992, 0.941 and 0.980 (before: 0.960, 0.966, 0.973, 0.931,
 0.967). Groups read, the contributor's count kept in the readings: 98.2%, 98.5%, 99.4%, 95.0%, 99.0%.
 
-Not done: the 878-as-*in* places and the other whole-word guesses were not looked at on the images; the image checks
-above are by one person with an AI model (Claude), and the crops are given so that they can be checked.
+Not done: the whole-word guesses were not looked at on the images; the image checks above are by one person with an AI
+model (Claude), and the crops are given so that they can be checked.
+
+### Second round (23 Dec 2026, PR #3325 review)
+
+The maintainers merged #3325 (in #3369) and asked for two more looks; done by G. Fagerlind with Claude on the same TIFFs.
+
+- *acquis* (no. 41, 507 ae + 372 qui + s; the writer spells it *aequis*) and *boudez* (163 bo, 758 v, 50 des) are spelled
+  by the key values, as the maintainers noted, and are now read, no longer guesses.
+- *Vrillière*, second place (no. 41 page 5 lines 9-10, image 180 right): `638 675 990 267 263 74`. The second group of line 10
+  has no ascender in its middle figure, unlike the writer's 6 in 263 right beside it (and in 267 on page 3 line 2); it is
+  the writer's open 8. Transcription changed 267 -> 287 *li*, so the name reads from the key: v ri l li er e. Crop
+  `slips/no41_638_675_990_287_vrilliere.jpg`.
+- *Vrillière*, first place (no. 41 page 3 line 1, image 179 right): `301 975 150 987 263 74`. 975 and 987 are written
+  clearly, with the same 9 as 943 on the next line. Each is one digit from the value the name needs (675 ri, 287 li), and
+  the second place spells the name with those values, but two of the six groups are slips, so the other groups of the word
+  are not all read and the place stays a guess under the rule. Crop `slips/no41_975_987_vrilliere.jpg`.
+- 878 for 818 *in*, four places. In this hand the 7 has a hooked top bar (797, 773, 788) and the 1 is a plain stroke
+  (818 on no. 38 page 1 line 12, no. 39 page 3 line 3):
+
+| no. | place (image) | word | what the image shows | crop |
+|---|---|---|---|---|
+| 38 | page 1 line 11 (167) | *individus* | middle figure with a short top bar, like a small 7 | `slips/no38_878_individus.jpg` |
+| 38 | page 2 line 1 (168 left) | *moins* | middle figure a plain stroke, more like 1: the group may be 818 as written | `slips/no38_878_moins.jpg` |
+| 38 | page 4 line 16 (169 left) | *inspiré* | middle figure a stroke with a faint tick; 1 or 7 | `slips/no38_878_inspire.jpg` |
+| 39 | page 3 line 12 (173 right) | *inspirés* | middle figure with a short hook at the top, like a small 7 | `slips/no39_878_inspires.jpg` |
+
+  Each place is inside a word whose other groups are read, so all four are written `{+in}` and counted as read (where the
+  figure cannot be told apart, the README rule counts it either way). The transcriptions keep 878; for *moins* a person
+  may prefer to change it to 818.
+
+Groups read after this round: no. 38 98.5%, no. 39 98.7%, no. 41 95.6%. Shares by words with `v10_relabel.py` do not move
+(0.982, 0.994, 0.992, 0.973, 0.990), because that tool does not count guesses as holes; counting guesses as holes:
+0.978, 0.980, 0.992, 0.953, 0.980 (no. 41 at 0.953, the maintainers' 95.3%).
 
 ## Remaining gaps
 

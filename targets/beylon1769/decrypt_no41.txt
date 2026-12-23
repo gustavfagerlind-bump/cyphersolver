@@ -1,5 +1,5 @@
 # no. 41, looked up in data/key/f474_image24.tsv. Under each line: the full table value of each group.
-# Uppsala UB, Gustavianska F 525, no. 41 (Alvin 270080, images 178-184). Transcription: the Claude Sonnet reading, compared group by group with OpenAI Codex (95.9%). Two changes after checking the image: the marginal "169 607" on image 180 (left, bottom) is placed after 801 where a # sign refers to it (the Codex position); "3?2" read as 362. [x ...] = struck out, {...} = written between the lines. Changed on 7 December 2026 after a check of the original images by Claude and OpenAI Codex, following the comparisons by B. Dudout and A. Beling (dbourdeau/cyphersolver#1342): groups 543 (running numbers; list in docs/METHOD.en.md). Changed on 23 December 2026 after a check of image 178 by the maintainers and G. Fagerlind (dbourdeau/cyphersolver#3096): page 1 line 7 group 1, 418 -> 818 (the first figure is the writer's looped 8, not 4).
+# Uppsala UB, Gustavianska F 525, no. 41 (Alvin 270080, images 178-184). Transcription: the Claude Sonnet reading, compared group by group with OpenAI Codex (95.9%). Two changes after checking the image: the marginal "169 607" on image 180 (left, bottom) is placed after 801 where a # sign refers to it (the Codex position); "3?2" read as 362. [x ...] = struck out, {...} = written between the lines. Changed on 7 December 2026 after a check of the original images by Claude and OpenAI Codex, following the comparisons by B. Dudout and A. Beling (dbourdeau/cyphersolver#1342): groups 543 (running numbers; list in docs/METHOD.en.md). Changed on 23 December 2026 after a check of image 178 by the maintainers and G. Fagerlind (dbourdeau/cyphersolver#3096): page 1 line 7 group 1, 418 -> 818 (the first figure is the writer's looped 8, not 4). Changed on 23 December 2026 after a check of image 180 by G. Fagerlind with Claude (dbourdeau/cyphersolver#3325): page 5 line 10 group 2, 267 -> 287 (the middle figure has no ascender, unlike the writer's 6 in 263 beside it; it is the writer's open 8).
 # page 1 (images 1+2) 2:overlap 9
 1040 73 88 143 97 1014 37 886
    ce | Flandre,amans | Hollande,ois | M. le Cte de Modène | ex | Venise,ien,s | satisfa,ire,ction | difficil,s,ulté
@@ -111,8 +111,8 @@
    che | r | am | i | que | quatre | ecrit,s,e,re
 604 454 2 70 44 638 675
    van,t | aujourdhuy | a | m | de la | v | ri
-990 267 263 74 1164 697 3
-   l | re | er | e | sur | votre | correspondant,s,ce,s
+990 287 263 74 1164 697 3
+   l | li | er | e | sur | votre | correspondant,s,ce,s
 1140 1167 14 1120 602 146 40
    avec | est,es,m | de | bre | te | ville,s | je
 # page 6 (images 11+12) 12:overlap 7
